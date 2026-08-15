@@ -107,6 +107,8 @@ Sample Message	Prediction
 "Hey, are you coming to the study group tonight?"	✅ HAM
 "Your Amazon package has been dispatched."	✅ HAM
 "Can you pick up the kids from school today?"	✅ HAM
+
+
 📁 Repository Structure
 Email-SMS-Spam-Detector/
 │
@@ -115,6 +117,8 @@ Email-SMS-Spam-Detector/
 ├── Email_SMS_Spam_Detection_using_Machine_Learning.ipynb
 │
 └── BSAI_4A_AI_REPORT_spam_detector_report.docx
+
+
 ▶️ How to Run
 Step 1 — Open Google Colab
 
@@ -134,9 +138,14 @@ Split the data.
 Apply TF-IDF vectorization.
 Train the Multinomial Naive Bayes model.
 Evaluate the model.
+
+
 Step 4 — Save the Model
 
 Run the model-saving cell to save the trained model and required components.
+
+
+-----
 
 Step 5 — Launch Gradio
 
@@ -188,11 +197,3 @@ Gradio
 Google Colab
 
 
-
-
-
-
-
-Confidence Score
-        ↓
-Gradio User Interface
